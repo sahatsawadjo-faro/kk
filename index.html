@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>เข้าสู่ระบบ</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="auth">
+    <section class="card" aria-labelledby="login-title">
+      <div class="brand" aria-hidden="true">KK</div>
+      <h1 id="login-title">เข้าสู่ระบบ</h1>
+      <p class="subtitle">ยินดีต้อนรับกลับมา กรุณากรอกข้อมูลเพื่อเข้าใช้งาน</p>
+
+      <form id="login-form" novalidate>
+        <div class="field">
+          <label for="identifier">อีเมลหรือชื่อผู้ใช้</label>
+          <input id="identifier" name="identifier" type="text" autocomplete="username"
+                 placeholder="you@example.com" aria-describedby="identifier-error" required />
+          <p class="error" id="identifier-error" role="alert"></p>
+        </div>
+
+        <div class="field">
+          <div class="label-row">
+            <label for="password">รหัสผ่าน</label>
+            <a href="#" class="link small">ลืมรหัสผ่าน?</a>
+          </div>
+          <div class="password-wrap">
+            <input id="password" name="password" type="password" autocomplete="current-password"
+                   placeholder="อย่างน้อย 8 ตัวอักษร" aria-describedby="password-error" required />
+            <button type="button" class="toggle" id="toggle-password"
+                    aria-label="แสดงรหัสผ่าน" aria-pressed="false">แสดง</button>
+          </div>
+          <p class="error" id="password-error" role="alert"></p>
+        </div>
+
+        <label class="remember">
+          <input type="checkbox" id="remember" name="remember" />
+          <span>จดจำฉันไว้ในระบบ</span>
+        </label>
+
+        <button type="submit" class="submit" id="submit-btn">
+          <span class="spinner" aria-hidden="true"></span>
+          <span class="label">เข้าสู่ระบบ</span>
+        </button>
+
+        <p class="status" id="form-status" role="status" aria-live="polite"></p>
+      </form>
+
+      <p class="footer">ยังไม่มีบัญชี? <a href="#" class="link">สมัครสมาชิก</a></p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
